@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QUANTO TA O KG DA PANGA.COM</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to bottom, #dbeafe, #93c5fd);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  max-width: 400px;
+  width: 90%;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.preco {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.fonte {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+  </style>
+</head>
+<body>  <h1>QUANTO TA O KG DA PANGA.COM</h1>  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Pangasius_hypophthalmus.jpg" alt="Peixe Panga" /><div class="preco">R$ 19,90 / kg</div>
+
+<div class="fonte">Fonte: Mercado Municipal (valor ilustrativo)</div>
+
+  </div>  <footer>
+    © 2026 QUANTO TA O KG DA PANGA.COM
+  </footer></body>
+</html>
